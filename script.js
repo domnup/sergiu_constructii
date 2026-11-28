@@ -6,7 +6,7 @@ const ENQUIRY_MODE = 'preview'; // Switch to 'netlify' only after launch sign-of
 const CONTACT = Object.freeze({
   phone: '+40 757 553 215', // Numărul confirmat de firmă: 0757553215
   whatsapp: '',   // Doar cifre, cu prefix de țară, fără + (ex: 407xxxxxxxx)
-  email: ''        // Exemplu: contact@domeniu.ro
+  email: 'conssergiu7@gmail.com' // Adresa confirmată de firmă
 });
 
 const menuToggle = document.querySelector('.menu-toggle');
